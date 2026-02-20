@@ -1,7 +1,7 @@
 const http = require('http');
 const crypto = require('crypto');
 
-const API_URL = 'http://localhost:3000';
+const API_URL = 'http://127.0.0.1:3000';
 const USERNAME = `user_${Date.now()}`;
 const EMAIL = `user_${Date.now()}@example.com`;
 const PASSWORD = 'Password123!';

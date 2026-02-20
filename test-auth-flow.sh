@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Configuration
-API_URL="http://localhost:3000"
+API_URL="http://127.0.0.1:3000"
 USERNAME="testuser_$(date +%s)"
 EMAIL="testuser_$(date +%s)@example.com"
 PASSWORD="Password123!"
