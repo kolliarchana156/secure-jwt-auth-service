@@ -9,6 +9,7 @@ const loginLimiter = rateLimit({
     },
     standardHeaders: true, // Return rate limit info in the `RateLimit-*` headers
     legacyHeaders: true, // Enable the `X-RateLimit-*` headers
+    skipSuccessfulRequests: true, // Successful logins should not count towards the limit
 });
 
 module.exports = loginLimiter;
