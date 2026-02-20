@@ -21,8 +21,8 @@ A secure, stateless authentication API built with Node.js, Express, and PostgreS
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
-    cd <repository-directory>
+    git clone https://github.com/Srikar-jayanthi/secure-jwt-auth-service.git
+    cd secure-jwt-auth-service
     ```
 
 2.  **Generate RSA Keys:**
