@@ -16,15 +16,19 @@ try {
 }
 
 const signAccessToken = (user) => {
+    const iat = Math.floor(Date.now() / 1000);
+    const exp = iat + 900; // 15 minutes
+
     const payload = {
         iss: 'secure-jwt-auth-service', // Issuer
         sub: user.username, // Subject
+        iat: iat,
+        exp: exp,
         roles: ['user'], // Roles (hardcoded for this task)
     };
 
     return jwt.sign(payload, privateKey, {
-        algorithm: 'RS256',
-        expiresIn: '900s' // 15 minutes
+        algorithm: 'RS256'
     });
 };
 

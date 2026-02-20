@@ -8,7 +8,7 @@ const loginLimiter = rateLimit({
         message: 'Too many login attempts, please try again later.'
     },
     standardHeaders: true, // Return rate limit info in the `RateLimit-*` headers
-    legacyHeaders: false, // Disable the `X-RateLimit-*` headers
+    legacyHeaders: true, // Enable the `X-RateLimit-*` headers
 });
 
 module.exports = loginLimiter;
